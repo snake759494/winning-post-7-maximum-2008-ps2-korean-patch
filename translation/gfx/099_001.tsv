@@ -1,0 +1,55 @@
+0	0	3	64	28	T	-	거리 적성	color=304701,outline=ADBB33
+1	68	3	74	28	T	-	본주	color=304701,outline=ADBB33
+2	148	3	74	28	T	-	마주	color=304701,outline=ADBB33
+3	228	3	74	28	T	-	더트 성적	color=304701,outline=ADBB33
+4	308	3	74	28	T	-	번식 실적	color=304701,outline=ADBB33
+5	388	3	74	28	T	-	자마 GⅠ	color=304701,outline=ADBB33
+6	462	3	30	28	T	-	착	color=304701,outline=ADBB33
+7	0	35	64	28	T	-	마장 적성	color=304701,outline=ADBB33
+8	68	35	74	28	T	-	교배료	color=304701,outline=ADBB33
+9	148	35	74	28	T	-	생산자	color=304701,outline=ADBB33
+10	228	35	74	28	T	-	경주 성적	color=304701,outline=ADBB33
+11	308	35	74	28	T	-	자마 승리 거리	color=304701,outline=ADBB33
+12	388	34	74	30	T	-	어닝\n인덱스	color=304701,outline=ADBB33,size=12
+13	462	35	30	28	T	-	명	color=304701,outline=ADBB33
+14	0	67	64	28	T	-	각질	color=304701,outline=ADBB33
+15	68	67	74	28	T	-	계양처	color=304701,outline=ADBB33
+16	148	67	74	28	T	-	마방	color=304701,outline=ADBB33
+17	228	67	74	28	T	-	주요 승리	color=304701,outline=ADBB33
+18	308	67	74	28	T	-	마명	color=304701,outline=ADBB33
+19	388	67	74	28	T	-	개최 주	color=304701,outline=ADBB33
+20	462	67	30	28	T	-	두	color=304701,outline=ADBB33
+21	0	99	64	28	T	-	마체중	color=304701,outline=ADBB33
+22	68	99	74	28	T	-	잔여주	color=304701,outline=ADBB33
+23	148	99	74	28	T	-	주전 기수	color=304701,outline=ADBB33
+24	228	99	74	28	T	-	획득 타이틀	color=304701,outline=ADBB33
+25	308	99	74	28	T	-	성령	color=304701,outline=ADBB33
+26	388	99	74	28	T	-	평가	color=304701,outline=ADBB33
+27	462	99	30	28	T	-	번	color=304701,outline=ADBB33
+28	0	131	64	28	T	-	기질	color=304701,outline=ADBB33
+29	68	131	74	28	T	-	출신	color=304701,outline=ADBB33
+30	148	131	74	28	T	-	다음전	color=304701,outline=ADBB33
+31	228	131	74	28	T	-	수태 상황	color=304701,outline=ADBB33
+32	308	131	74	28	T	-	자마 상금	color=304701,outline=ADBB33
+33	388	131	74	28	T	-	비고	color=304701,outline=ADBB33
+34	462	131	30	28	T	-	근	color=304701,outline=ADBB33
+35	0	163	64	28	T	-	성장형	color=304701,outline=ADBB33
+36	68	163	74	28	T	-	활성 인자	color=304701,outline=ADBB33
+37	148	163	74	28	T	-	본상금	color=304701,outline=ADBB33
+38	228	163	74	28	T	-	교배	color=304701,outline=ADBB33
+39	308	163	74	28	T	-	이번 교배	color=304701,outline=ADBB33
+40	388	163	74	28	T	-	시작가	color=304701,outline=ADBB33
+41	0	195	64	28	T	-	중마장	color=304701,outline=ADBB33
+42	68	195	74	28	T	-	평가액	color=304701,outline=ADBB33
+43	148	195	74	28	T	-	총상금	color=304701,outline=ADBB33
+44	228	195	74	28	T	-	현역 자마	color=304701,outline=ADBB33
+45	308	195	74	28	T	-	리딩	color=304701,outline=ADBB33
+46	0	227	64	28	T	-	컨디션	color=304701,outline=ADBB33
+47	68	227	74	28	T	-	거래액	color=304701,outline=ADBB33
+48	148	227	74	28	T	-	전 성적	color=304701,outline=ADBB33
+49	228	227	74	28	T	-	출산 두수	color=304701,outline=ADBB33
+50	308	227	74	28	T	-	자마 중상	color=304701,outline=ADBB33
+51	386	192	62	23	T	-	육성도	color=304701,outline=ADBB33
+52	386	216	36	23	T	-	일본	color=304701,outline=ADBB33
+53	422	216	35	23	T	-	미국	color=304701,outline=ADBB33
+54	458	216	32	23	T	-	유럽	color=304701,outline=ADBB33

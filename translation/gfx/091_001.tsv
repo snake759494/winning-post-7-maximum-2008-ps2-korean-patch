@@ -1,0 +1,16 @@
+0	0	5	100	23	T	-	커스텀 레이스	outline=none,color=201A04,amax=190
+1	0	37	100	23	T	-	시리즈 모드	outline=none,color=201A04,amax=190
+2	0	68	100	24	T	-	데이터 편집	outline=none,color=201A04,amax=190
+3	0	101	100	23	T	-	VTR 재생	outline=none,color=201A04,amax=190
+4	0	133	100	23	T	-	경마장 선택	outline=none,color=201A04,amax=190
+5	0	165	101	23	T	-	시리즈 선택	outline=none,color=201A04,amax=190
+6	0	196	100	24	T	-	대전 데이터 로드	outline=none,color=201A04,amax=190
+7	0	229	100	23	T	-	등록/취소	outline=none,color=201A04,amax=190
+8	0	260	100	24	T	-	패스워드 등록	outline=none,color=201A04,amax=190
+9	0	293	100	23	T	-	기수 부담중량	outline=none,color=201A04,amax=190
+10	0	325	100	23	T	-	경주	outline=none,color=201A04,amax=190
+11	0	356	100	24	T	-	원본 데이터 로드	outline=none,color=201A04,amax=190
+12	0	388	100	24	T	-	대상 데이터 로드	outline=none,color=201A04,amax=190
+13	0	421	100	23	T	-	패스워드로 추가	outline=none,color=201A04,amax=190
+14	0	453	100	23	T	-	편집	outline=none,color=201A04,amax=190
+15	0	484	101	24	T	-	대상 데이터 저장	outline=none,color=201A04,amax=190

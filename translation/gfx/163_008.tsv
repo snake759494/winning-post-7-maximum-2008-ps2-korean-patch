@@ -1,0 +1,22 @@
+0	34	5	67	16	F	-	코에이 경마회	fill=D0D0B8,color=504860,outline=none,margin=1
+1	112	5	100	18	F	-	쌍승 흘리기	fill=D0D0B8,color=504860,outline=none,margin=1
+2	214	12	102	10	F	-	【쌍승/삼쌍승】투표 카드	fill=D0D0B8,color=504860,outline=none,margin=1
+3	13	29	44	12	F	-	종류	fill=504860,color=D8D8C8,outline=none,margin=0
+4	9	46	15	48	F	-	쌍\n\n승	fill=D0D0B8,color=504860,outline=none,margin=1,size=14
+5	25	44	35	12	F	-	삼쌍승	fill=D0D0B8,color=504860,outline=none,margin=1,margin=0
+6	26	58	16	36	F	-	축\n1\n두	fill=D0D0B8,color=504860,outline=none,margin=1
+7	42	58	16	36	F	-	축\n2\n두	fill=D0D0B8,color=504860,outline=none,margin=1
+8	110	29	101	12	F	-	1착(마번)	fill=504860,color=D8D8C8,outline=none,margin=0
+9	258	29	96	12	F	-	2착(마번)	fill=504860,color=D8D8C8,outline=none,margin=0
+10	405	29	89	12	F	-	3착(마번)	fill=504860,color=D8D8C8,outline=none,margin=0
+11	72	62	18	20	F	-	축	fill=98B0B0,color=504860,outline=none,margin=0
+12	190	110	104	12	F	-	상대(마번)	fill=504860,color=D8D8C8,outline=none,margin=0
+13	141	137	19	33	F	-	상\n대	fill=98B0B0,color=504860,outline=none,margin=0
+14	305	125	15	35	F	-	전\n체	fill=D0D0B8,color=504860,outline=none,margin=1
+15	329	110	67	11	F	-	1점당 금액	fill=98B8B0,color=504860,outline=none,margin=0
+16	403	108	34	15	F	-	단위	fill=98B8B0,color=504860,outline=none,margin=0
+17	442	110	28	11	F	-	멀티	fill=98B8B0,color=504860,outline=none,margin=0
+18	404	124	14	33	F	-	십\n만\n엔	fill=D0D0B8,color=504860,outline=none,margin=1
+19	419	124	14	33	F	-	일\n만\n엔	fill=D0D0B8,color=504860,outline=none,margin=1
+20	447	124	15	34	F	-	멀\n티	fill=D0D0B8,color=504860,outline=none,margin=1
+21	477	124	18	33	F	-	구\n입	fill=D0D0B8,color=504860,outline=none,margin=1

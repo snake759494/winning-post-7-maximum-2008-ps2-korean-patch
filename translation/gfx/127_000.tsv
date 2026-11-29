@@ -1,0 +1,51 @@
+0	-15	1	68	22	T	-	배합 이론	margin=0
+1	-15	25	68	22	T	-	마  장	margin=0
+2	-15	49	68	22	T	-	거  리	margin=0
+3	-15	73	68	22	T	-	성장형	margin=0
+4	-15	97	68	22	T	-	닉스	margin=0
+5	-15	121	68	22	T	-	인브리드	margin=0
+6	-15	145	68	22	T	-	교배료	margin=0
+7	-15	169	68	22	T	-	혈  통	margin=0
+8	-15	193	68	22	T	-	건  강	margin=0
+9	-15	217	68	22	T	-	출  주	margin=0
+10	57	1	68	22	T	-	원  정	margin=0
+11	57	25	68	22	T	-	입사마 선택	margin=0
+12	57	49	68	22	T	-	모색 취향	margin=0
+13	57	73	68	22	T	-	은퇴 시기	margin=0
+14	57	97	68	22	T	-	위탁 마방	margin=0
+15	57	121	68	22	T	-	관  명	margin=0
+16	57	145	68	22	T	-	번식 암말	margin=0
+17	57	169	68	22	T	-	망아지	margin=0
+18	57	193	68	22	T	-	성  별	margin=0
+19	57	217	68	22	T	-	평가액	margin=0
+20	129	1	116	22	T	-	배합	margin=0,align=l
+21	129	25	116	22	T	-	경주	margin=0,align=l
+22	129	49	116	22	T	-	기타	margin=0,align=l
+23	129	73	116	22	T	-	감별안	margin=0,align=l
+24	129	97	116	22	T	-	번식 암말 취향	margin=0,align=l
+25	129	121	116	22	T	-	망아지 취향	margin=0,align=l
+26	129	145	116	22	T	-	망아지 입수처	margin=0,align=l
+27	246	1	34	17	T	-	불량	margin=0,align=r
+28	281	1	36	17	T	-	양호	margin=0,align=l
+29	246	19	34	17	T	-	더트	margin=0,align=r
+30	281	19	36	17	T	-	잔디	margin=0,align=l
+31	246	37	34	17	T	-	단거리	margin=0,align=r
+32	281	37	36	17	T	-	장거리	margin=0,align=l
+33	246	55	34	17	T	-	낮음	margin=0,align=r
+34	281	55	36	17	T	-	높음	margin=0,align=l
+35	246	73	34	17	T	-	조숙	margin=0,align=r
+36	281	73	36	17	T	-	만성	margin=0,align=l
+37	246	91	34	17	T	-	경시	margin=0,align=r
+38	281	91	36	17	T	-	중시	margin=0,align=l
+39	246	109	34	17	T	-	영세	margin=0,align=r
+40	281	109	36	17	T	-	유행	margin=0,align=l
+41	246	127	34	17	T	-	신중	margin=0,align=r
+42	281	127	36	17	T	-	강경	margin=0,align=l
+43	246	145	34	17	T	-	안 함	margin=0,align=r
+44	281	145	36	17	T	-	함	margin=0,align=l
+45	246	163	34	17	T	-	암	margin=0,align=r
+46	281	163	36	17	T	-	수	margin=0,align=l
+47	252	180	47	16	T	-	직거래	margin=0
+48	317	180	46	16	T	-	자가 생산	margin=0
+49	379	180	48	16	T	-	국내 경매	margin=0
+50	443	180	49	16	T	-	해외 경매	margin=0

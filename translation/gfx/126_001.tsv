@@ -1,0 +1,8 @@
+0	-15	0	148	30	T	-	마구 장착 설정	align=l
+1	-14	33	172	28	T	-	섀도롤	align=l
+2	-13	64	241	30	T	-	블링커 귀덮개	align=l
+3	-15	96	124	29	T	-	붕대	align=l
+4	114	98	74	27	T	-	귀덮개	align=l
+5	-10	132	128	18	F	-	자동 마구 ON	margin=0,color=3A5208
+6	-10	158	128	18	F	-	자동 마구 OFF	margin=0,color=3A5208
+7	-10	184	128	18	F	-	오리지널	margin=0,color=5A2808

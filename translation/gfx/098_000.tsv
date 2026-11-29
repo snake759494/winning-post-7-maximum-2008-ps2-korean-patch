@@ -1,0 +1,115 @@
+0	0	3	38	28	T	-	마명	color=304701,outline=ADBB33
+1	44	3	50	28	T	-	컨디션	color=304701,outline=ADBB33
+2	100	3	50	28	T	-	이름	color=304701,outline=ADBB33
+3	156	3	50	28	T	-	도주선행	color=304701,outline=ADBB33
+4	212	3	50	28	T	-	긴고삐	color=304701,outline=ADBB33
+5	268	3	50	28	T	-	풍차채찍	color=304701,outline=ADBB33
+6	324	3	50	28	T	-	2세전	color=304701,outline=ADBB33
+7	380	3	50	28	T	-	실전급변	color=304701,outline=ADBB33
+8	436	3	50	28	T	-	시작가	color=304701,outline=ADBB33
+9	0	35	38	28	T	-	성령	color=304701,outline=ADBB33
+10	44	35	50	28	T	-	피로	color=304701,outline=ADBB33
+11	100	35	50	28	T	-	명성	color=304701,outline=ADBB33
+12	156	35	50	28	T	-	선행선입	color=304701,outline=ADBB33
+13	212	35	50	28	T	-	교체	color=304701,outline=ADBB33
+14	268	35	50	28	T	-	완력	color=304701,outline=ADBB33
+15	324	35	50	28	T	-	3세전	color=304701,outline=ADBB33
+16	380	35	50	28	T	-	스파르타	color=304701,outline=ADBB33
+17	436	35	50	28	T	-	타입	color=304701,outline=ADBB33
+18	0	67	38	28	T	-	다음전	color=304701,outline=ADBB33
+19	44	67	50	28	T	-	전주	color=304701,outline=ADBB33
+20	100	67	50	28	T	-	지구	color=304701,outline=ADBB33
+21	156	67	50	28	T	-	선입추입	color=304701,outline=ADBB33
+22	212	67	50	28	T	-	해외	color=304701,outline=ADBB33
+23	268	67	50	28	T	-	페이스	color=304701,outline=ADBB33
+24	324	67	50	28	T	-	고마전	color=304701,outline=ADBB33
+25	380	67	50	28	T	-	가벼운조교	color=304701,outline=ADBB33
+26	436	67	50	28	T	-	타임	color=304701,outline=ADBB33
+27	0	99	38	28	T	-	마주	color=304701,outline=ADBB33
+28	44	99	50	28	T	-	출신	color=304701,outline=ADBB33
+29	100	99	50	28	T	-	나이	color=304701,outline=ADBB33
+30	156	99	50	28	T	-	신마	color=304701,outline=ADBB33
+31	212	99	50	28	T	-	암말	color=304701,outline=ADBB33
+32	268	99	50	28	T	-	상마안	color=304701,outline=ADBB33
+33	324	99	50	28	T	-	단거리	color=304701,outline=ADBB33
+34	380	99	50	28	T	-	동향	color=304701,outline=ADBB33
+35	436	99	50	28	T	-	배합	color=304701,outline=ADBB33
+36	0	131	38	28	T	-	마방	color=304701,outline=ADBB33
+37	44	131	50	28	T	-	본주	color=304701,outline=ADBB33
+38	100	131	50	28	T	-	소속	color=304701,outline=ADBB33
+39	156	131	50	28	T	-	대경주	color=304701,outline=ADBB33
+40	212	131	50	28	T	-	순응	color=304701,outline=ADBB33
+41	268	131	50	28	T	-	번뜩임	color=304701,outline=ADBB33
+42	324	131	50	28	T	-	장거리	color=304701,outline=ADBB33
+43	380	131	50	28	T	-	상장	color=304701,outline=ADBB33
+44	436	131	50	28	T	-	단평	color=304701,outline=ADBB33
+45	0	163	38	28	T	-	계통	color=304701,outline=ADBB33
+46	44	163	50	28	T	-	기질	color=304701,outline=ADBB33
+47	100	163	50	28	T	-	거점	color=304701,outline=ADBB33
+48	156	163	50	28	T	-	중마장	color=304701,outline=ADBB33
+49	212	163	50	28	T	-	잔디	color=304701,outline=ADBB33
+50	268	163	50	28	T	-	조교	color=304701,outline=ADBB33
+51	324	163	50	28	T	-	수송	color=304701,outline=ADBB33
+52	380	163	50	28	T	-	출주여부	color=304701,outline=ADBB33
+53	436	163	50	28	T	-	순위	color=304701,outline=ADBB33
+54	0	195	38	28	T	-	관전	color=304701,outline=ADBB33
+55	44	195	50	28	T	-	상태	color=304701,outline=ADBB33
+56	100	195	50	28	T	-	부적	color=304701,outline=ADBB33
+57	156	195	50	28	T	-	로컬	color=304701,outline=ADBB33
+58	212	195	50	28	T	-	더트	color=304701,outline=ADBB33
+59	268	195	50	28	T	-	몸상태	color=304701,outline=ADBB33
+60	324	195	50	28	T	-	기질난	color=304701,outline=ADBB33
+61	0	227	38	28	T	-	사실	color=304701,outline=ADBB33
+62	44	227	50	28	T	-	마령	color=304701,outline=ADBB33
+63	156	227	50	28	T	-	스타트	color=304701,outline=ADBB33
+64	212	227	50	28	T	-	복병	color=304701,outline=ADBB33
+65	268	227	50	28	T	-	체중	color=304701,outline=ADBB33
+66	324	227	50	28	T	-	휴식후	color=304701,outline=ADBB33
+67	380	195	106	28	T	-	주요 승리	color=304701,outline=ADBB33
+68	380	227	74	28	T	-	득표수	color=304701,outline=ADBB33
+69	0	259	64	28	T	-	육성도	color=304701,outline=ADBB33
+70	68	259	74	28	T	-	마장 적성	color=304701,outline=ADBB33
+71	148	259	74	28	T	-	소유 두수	color=304701,outline=ADBB33
+72	228	259	74	28	T	-	통산 GⅠ	color=304701,outline=ADBB33
+73	308	259	74	28	T	-	모집액	color=304701,outline=ADBB33
+74	388	259	74	28	T	-	소유주	color=304701,outline=ADBB33
+75	0	291	64	28	T	-	총상금	color=304701,outline=ADBB33
+76	68	291	74	28	T	-	거리 적성	color=304701,outline=ADBB33
+77	148	291	74	28	T	-	올해 성적	color=304701,outline=ADBB33
+78	228	291	74	28	T	-	전속 기수	color=304701,outline=ADBB33
+79	308	291	74	28	T	-	클래스	color=304701,outline=ADBB33
+80	388	291	74	28	T	-	활성 인자	color=304701,outline=ADBB33
+81	0	323	64	28	T	-	생산자	color=304701,outline=ADBB33
+82	68	323	74	28	T	-	계양처	color=304701,outline=ADBB33
+83	148	323	74	28	T	-	통산 성적	color=304701,outline=ADBB33
+84	228	323	74	28	T	-	거래액	color=304701,outline=ADBB33
+85	0	355	64	28	T	-	거래 형태	color=304701,outline=ADBB33
+86	68	355	74	28	T	-	평가액	color=304701,outline=ADBB33
+87	148	355	74	28	T	-	현역마	color=304701,outline=ADBB33
+88	228	355	74	28	T	-	은퇴 후	color=304701,outline=ADBB33
+89	0	387	64	28	T	-	성장형	color=304701,outline=ADBB33
+90	68	387	74	28	T	-	수태 상황	color=304701,outline=ADBB33
+91	148	387	74	28	T	-	망아지	color=304701,outline=ADBB33
+92	228	387	74	28	T	-	구입액	color=304701,outline=ADBB33
+93	0	419	64	28	T	-	교배료	color=304701,outline=ADBB33
+94	68	419	74	28	T	-	우호도	color=304701,outline=ADBB33
+95	148	419	74	28	T	-	씨수말	color=304701,outline=ADBB33
+96	228	419	74	28	T	-	매각액	color=304701,outline=ADBB33
+97	0	451	64	28	T	-	잔여주	color=304701,outline=ADBB33
+98	68	451	74	28	T	-	소유 목장	color=304701,outline=ADBB33
+99	148	451	74	28	T	-	번식 암말	color=304701,outline=ADBB33
+100	228	451	74	28	T	-	매각처	color=304701,outline=ADBB33
+101	0	483	64	28	T	-	올해 상금	color=304701,outline=ADBB33
+102	68	483	74	28	T	-	닉스	color=304701,outline=ADBB33
+103	148	483	74	28	T	-	위탁수	color=304701,outline=ADBB33
+104	228	483	74	28	T	-	입사처	color=304701,outline=ADBB33
+105	306	323	112	28	T	-	인브리드	color=304701,outline=ADBB33
+106	424	323	74	28	T	-	폭발력	color=304701,outline=ADBB33
+107	306	355	140	28	T	-	교배 씨수말	color=304701,outline=ADBB33
+108	306	387	148	28	T	-	클래스(국제R)	color=304701,outline=ADBB33
+109	306	419	148	28	T	-	소유마(승리)	color=304701,outline=ADBB33
+110	462	419	30	28	T	-	부	color=304701,outline=ADBB33
+111	306	451	148	28	T	-	대표 자마(승리)	color=304701,outline=ADBB33
+112	462	451	30	28	T	-	모	color=304701,outline=ADBB33
+113	306	483	148	28	T	-	생산마(승리)	color=304701,outline=ADBB33
+114	462	483	30	28	T	-	속	color=304701,outline=ADBB33

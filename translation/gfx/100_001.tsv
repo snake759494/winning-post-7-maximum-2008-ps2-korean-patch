@@ -1,0 +1,60 @@
+0	-15	3	76	21	T	-	1월 1주	color=304701,outline=none,amax=216
+1	-15	27	76	21	T	-	1월 2주	color=304701,outline=none,amax=216
+2	-15	51	76	21	T	-	1월 3주	color=304701,outline=none,amax=216
+3	-15	75	76	21	T	-	1월 4주	color=304701,outline=none,amax=216
+4	-15	99	76	21	T	-	2월 1주	color=304701,outline=none,amax=216
+5	-15	123	76	21	T	-	2월 2주	color=304701,outline=none,amax=216
+6	-15	147	76	21	T	-	2월 3주	color=304701,outline=none,amax=216
+7	-15	171	76	21	T	-	2월 4주	color=304701,outline=none,amax=216
+8	-15	195	76	21	T	-	3월 1주	color=304701,outline=none,amax=216
+9	-15	219	76	21	T	-	3월 2주	color=304701,outline=none,amax=216
+10	81	3	65	21	T	-	3월 3주	color=304701,outline=none,amax=216
+11	81	27	65	21	T	-	3월 4주	color=304701,outline=none,amax=216
+12	81	51	65	21	T	-	3월 5주	color=304701,outline=none,amax=216
+13	81	75	65	21	T	-	4월 1주	color=304701,outline=none,amax=216
+14	81	99	65	21	T	-	4월 2주	color=304701,outline=none,amax=216
+15	81	123	65	21	T	-	4월 3주	color=304701,outline=none,amax=216
+16	81	147	65	21	T	-	4월 4주	color=304701,outline=none,amax=216
+17	81	171	65	21	T	-	5월 1주	color=304701,outline=none,amax=216
+18	81	195	65	21	T	-	5월 2주	color=304701,outline=none,amax=216
+19	81	219	65	21	T	-	5월 3주	color=304701,outline=none,amax=216
+20	165	3	65	21	T	-	5월 4주	color=304701,outline=none,amax=216
+21	165	27	65	21	T	-	5월 5주	color=304701,outline=none,amax=216
+22	165	51	65	21	T	-	6월 1주	color=304701,outline=none,amax=216
+23	165	75	65	21	T	-	6월 2주	color=304701,outline=none,amax=216
+24	165	99	65	21	T	-	6월 3주	color=304701,outline=none,amax=216
+25	165	123	65	21	T	-	6월 4주	color=304701,outline=none,amax=216
+26	165	147	65	21	T	-	7월 1주	color=304701,outline=none,amax=216
+27	165	171	65	21	T	-	7월 2주	color=304701,outline=none,amax=216
+28	165	195	65	21	T	-	7월 3주	color=304701,outline=none,amax=216
+29	165	219	65	21	T	-	7월 4주	color=304701,outline=none,amax=216
+30	250	3	65	21	T	-	8월 1주	color=304701,outline=none,amax=216
+31	250	27	65	21	T	-	8월 2주	color=304701,outline=none,amax=216
+32	250	51	65	21	T	-	8월 3주	color=304701,outline=none,amax=216
+33	250	75	65	21	T	-	8월 4주	color=304701,outline=none,amax=216
+34	250	99	65	21	T	-	8월 5주	color=304701,outline=none,amax=216
+35	250	123	65	21	T	-	9월 1주	color=304701,outline=none,amax=216
+36	250	147	65	21	T	-	9월 2주	color=304701,outline=none,amax=216
+37	250	171	65	21	T	-	9월 3주	color=304701,outline=none,amax=216
+38	250	195	65	21	T	-	9월 4주	color=304701,outline=none,amax=216
+39	322	3	76	21	T	-	10월 2주	color=304701,outline=none,amax=216
+40	322	27	76	21	T	-	10월 3주	color=304701,outline=none,amax=216
+41	322	51	76	21	T	-	10월 4주	color=304701,outline=none,amax=216
+42	322	75	76	21	T	-	10월 5주	color=304701,outline=none,amax=216
+43	322	99	76	21	T	-	11월 1주	color=304701,outline=none,amax=216
+44	322	123	76	21	T	-	11월 2주	color=304701,outline=none,amax=216
+45	322	147	76	21	T	-	11월 3주	color=304701,outline=none,amax=216
+46	322	171	76	21	T	-	11월 4주	color=304701,outline=none,amax=216
+47	322	195	76	21	T	-	12월 1주	color=304701,outline=none,amax=216
+48	322	219	76	21	T	-	12월 2주	color=304701,outline=none,amax=216
+49	406	3	77	21	T	-	12월 3주	color=304701,outline=none,amax=216
+50	406	27	77	21	T	-	12월 4주	color=304701,outline=none,amax=216
+51	238	219	77	21	T	-	10월 1주	color=304701,outline=none,amax=216
+52	406	75	37	21	T	-	조건	color=304701,outline=none,amax=216
+53	447	75	47	21	T	-	등록	outline=none
+54	414	99	21	21	T	-	연령	color=304701,outline=none,amax=216
+55	447	99	47	21	T	-	결과	outline=none
+56	406	123	37	21	T	-	지구	color=304701,outline=none,amax=216
+57	414	147	21	21	T	-	격	color=304701,outline=none,amax=216
+58	406	171	37	21	T	-	호주	color=304701,outline=none,amax=216
+59	410	195	47	21	T	-	2(2이상)	color=304701,outline=none,amax=216

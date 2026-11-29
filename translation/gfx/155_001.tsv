@@ -1,0 +1,11 @@
+0	-7	8	152	26	F	-	정지할 이벤트	align=l
+1	5	41	50	24	F	-	설정	
+2	75	41	48	24	F	-	일정	
+3	166	41	72	24	F	-	이벤트	
+4	-6	288	192	26	F	-	동향을 표시할 소유마	align=l
+5	5	325	50	24	F	-	표시	
+6	87	325	76	24	F	-	소속국	
+7	277	288	46	21	F	-	계속	color=2E5A0E,outline=none,margin=1
+8	341	288	46	21	F	-	표시	color=2E5A0E,outline=none,margin=1
+9	277	319	46	19	F	-	정지	color=5A1E10,outline=none,margin=1
+10	341	319	46	19	F	-	비표시	color=5A1E10,outline=none,margin=1

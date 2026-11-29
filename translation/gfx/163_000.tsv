@@ -1,0 +1,15 @@
+0	10	13	95	24	F	-	마권 구입	
+1	138	46	82	21	F	-	구입 내용	
+2	259	47	82	23	F	-	구입 한도액	
+3	430	46	65	21	F	-	구입액 합	margin=0
+4	14	63	92	20	F	-	일반	color=4A4438,outline=none,margin=1
+5	14	93	92	20	F	-	복승 흘리기	color=4A4438,outline=none,margin=1
+6	14	123	92	20	F	-	쌍승 흘리기	color=4A4438,outline=none,margin=1
+7	14	153	92	20	F	-	박스	color=4A4438,outline=none,margin=1
+8	14	183	92	20	F	-	포메이션	color=4A4438,outline=none,margin=1
+9	144	74	41	21	F	-	단승	
+10	258	74	42	21	F	-	연승	
+11	372	74	41	21	F	-	틀복승	
+12	144	102	41	21	F	-	쌍승	
+13	258	102	41	21	F	-	와이드	
+14	372	102	41	21	F	-	삼복승	

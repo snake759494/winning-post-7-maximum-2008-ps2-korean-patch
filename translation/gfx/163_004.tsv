@@ -1,0 +1,22 @@
+0	34	5	67	16	F	-	코에이 경마회	fill=D0D0B0,color=304840,outline=none,margin=1
+1	103	11	242	12	F	-	【단승/연승/틀복/복승/쌍승/와이드/삼복/삼쌍】투표 카드	fill=D0D0B0,color=304840,outline=none,margin=1
+2	21	29	38	12	F	-	종류	fill=284840,color=E8F0E0,outline=none,margin=0
+3	92	29	118	12	F	-	1착(마번)	fill=284840,color=E8F0E0,outline=none,margin=0
+4	260	29	94	12	F	-	2착(마번)	fill=284840,color=E8F0E0,outline=none,margin=0
+5	10	46	19	36	F	-	단\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+6	29	46	19	36	F	-	연\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+7	48	46	19	36	F	-	틀\n복	fill=D0D0B0,color=304840,outline=none,margin=1
+8	67	46	19	36	F	-	복\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+9	10	115	19	36	F	-	쌍\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+10	29	115	19	36	F	-	와\n이\n드	fill=D0D0B0,color=304840,outline=none,margin=1
+11	48	115	19	36	F	-	삼\n복\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+12	67	115	19	36	F	-	삼\n쌍\n승	fill=D0D0B0,color=304840,outline=none,margin=1
+13	85	112	230	69	F	-	●단승·연승은 「1착·1두째」 칸에, 틀복승·복승·쌍승·와이드는 「1착·1두째」와 「2착·2두째」 칸에, 삼복승·삼쌍승은 모든 칸에 1개씩 마크해 주십시오.\n●쌍승에서 「우라」를 마크하면 1·2착이 뒤바뀐 조합도 동시에 구입할 수 있습니다.	fill=D0D0B0,color=304840,outline=none,wrap,size=10,lh=11,align=l
+14	326	110	28	11	F	-	쌍승만	fill=78B058,color=304840,outline=none,margin=0
+15	330	123	18	34	F	-	우\n라	fill=D0D0B0,color=304840,outline=none,margin=1
+16	358	110	70	11	F	-	1점당 금액	fill=78B058,color=304840,outline=none,margin=0
+17	436	110	31	14	F	-	단위	fill=78B058,color=304840,outline=none,margin=0
+18	435	125	14	47	F	-	십\n만\n엔	fill=D0D0B0,color=304840,outline=none,margin=1
+19	450	125	14	47	F	-	일\n만\n엔	fill=D0D0B0,color=304840,outline=none,margin=1
+20	477	126	17	31	F	-	구\n입	fill=D0D0B0,color=304840,outline=none,margin=1
+21	405	29	89	12	F	-	3착(마번)	fill=284840,color=E8F0E0,outline=none,margin=0

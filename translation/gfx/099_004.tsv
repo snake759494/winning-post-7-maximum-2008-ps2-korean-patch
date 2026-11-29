@@ -1,0 +1,19 @@
+0	51	3	47	19	T	-	상세	color=142600,outline=none,amax=230
+1	103	3	47	19	T	-	전적	color=142600,outline=none,amax=230
+2	155	3	47	19	T	-	부모 계통	color=142600,outline=none,amax=230
+3	51	24	47	19	T	-	능력	color=142600,outline=none,amax=230
+4	103	24	47	19	T	-	자마	color=142600,outline=none,amax=230
+5	155	24	47	19	T	-	자식 계통	color=142600,outline=none,amax=230
+6	51	47	47	19	T	-	성적	color=142600,outline=none,amax=230
+7	103	47	47	19	T	-	리포트	color=142600,outline=none,amax=230
+8	155	47	47	19	T	-	평가	color=142600,outline=none,amax=230
+9	51	69	47	19	T	-	혈통	color=142600,outline=none,amax=230
+10	103	69	47	19	T	-	그래프	color=142600,outline=none,amax=230
+11	70	99	88	16	F	-	자마 승리 경향	color=425515
+12	88	118	15	16	F	-	잔디	color=425515,margin=1
+13	135	118	44	16	F	-	더트	color=425515
+14	223	140	14	15	F	-	승	margin=0
+15	223	164	14	15	F	-	승	margin=0
+16	223	188	14	15	F	-	승	margin=0
+17	223	212	14	15	F	-	승	margin=0
+18	223	236	14	15	F	-	승	margin=0

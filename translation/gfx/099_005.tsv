@@ -1,0 +1,11 @@
+0	0	131	45	18	T	-	스피드	color=304701,outline=ADBB33
+1	54	131	52	18	T	-	유연성	color=304701,outline=ADBB33
+2	119	131	51	18	T	-	건강	color=304701,outline=ADBB33
+3	182	131	52	18	T	-	정신력	color=304701,outline=ADBB33
+4	0	155	45	18	T	-	파워	color=304701,outline=ADBB33
+5	54	155	52	18	T	-	승부 근성	color=304701,outline=ADBB33
+6	119	155	51	18	T	-	순발력	color=304701,outline=ADBB33
+7	182	155	52	18	T	-	영리함	color=304701,outline=ADBB33
+8	159	177	46	19	T	-	일본	color=142501,outline=none,amax=230
+9	159	199	46	19	T	-	미국	color=142501,outline=none,amax=230
+10	159	221	46	20	T	-	유럽	color=142501,outline=none,amax=230

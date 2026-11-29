@@ -1,0 +1,63 @@
+0	26	3	70	26	T	-	말 정보	outline=none,color=201904,amax=190
+1	126	3	112	26	T	-	경주마	outline=none,color=201904,amax=190
+2	254	3	104	26	T	-	우승컵	outline=none,color=201904,amax=190
+3	382	3	100	26	T	-	방목	outline=none,color=201904,amax=190
+4	26	35	70	26	T	-	인물 정보	outline=none,color=201904,amax=190
+5	126	35	112	26	T	-	망아지	outline=none,color=201904,amax=190
+6	254	35	104	26	T	-	전당마	outline=none,color=201904,amax=190
+7	382	35	100	26	T	-	마구	outline=none,color=201904,amax=190
+8	26	67	70	26	T	-	개최표	outline=none,color=201904,amax=190
+9	126	67	112	26	T	-	씨수말	outline=none,color=201904,amax=190
+10	254	67	104	26	T	-	레코드	outline=none,color=201904,amax=190
+11	382	67	100	26	T	-	은퇴	outline=none,color=201904,amax=190
+12	26	99	70	26	T	-	기능	outline=none,color=201904,amax=190
+13	126	99	112	26	T	-	번식 암말	outline=none,color=201904,amax=190
+14	254	99	104	26	T	-	연표	outline=none,color=201904,amax=190
+15	382	99	100	26	T	-	대전	outline=none,color=201904,amax=190
+16	26	131	70	26	T	-	코스포	outline=none,color=201904,amax=190
+17	126	131	112	26	T	-	마주	outline=none,color=201904,amax=190
+18	254	131	104	26	T	-	사이어 라인	outline=none,color=201904,amax=190
+19	382	131	100	26	T	-	매각	outline=none,color=201904,amax=190
+20	26	163	70	26	T	-	기록	outline=none,color=201904,amax=190
+21	126	163	112	26	T	-	기수	outline=none,color=201904,amax=190
+22	254	163	104	26	T	-	닉스 파일	outline=none,color=201904,amax=190
+23	382	163	100	26	T	-	구입	outline=none,color=201904,amax=190
+24	26	195	70	26	T	-	목장	outline=none,color=201904,amax=190
+25	126	195	112	26	T	-	조교사	outline=none,color=201904,amax=190
+26	254	195	104	26	T	-	경마 용어 사전	outline=none,color=201904,amax=190
+27	382	195	100	26	T	-	위탁마	outline=none,color=201904,amax=190
+28	26	227	70	26	T	-	클럽	outline=none,color=201904,amax=190
+29	126	227	112	26	T	-	세이브	outline=none,color=201904,amax=190
+30	254	227	104	26	T	-	수지	outline=none,color=201904,amax=190
+31	382	227	100	26	T	-	관리마	outline=none,color=201904,amax=190
+32	26	259	70	26	T	-	교배	outline=none,color=201904,amax=190
+33	126	259	112	26	T	-	로드	outline=none,color=201904,amax=190
+34	254	259	104	26	T	-	모집마	outline=none,color=201904,amax=190
+35	382	259	100	26	T	-	작성	outline=none,color=201904,amax=190
+36	26	291	70	26	T	-	경매	outline=none,color=201904,amax=190
+37	126	291	112	26	T	-	환경 설정	outline=none,color=201904,amax=190
+38	254	291	104	26	T	-	현역 활약마	outline=none,color=201904,amax=190
+39	382	291	100	26	T	-	이동	outline=none,color=201904,amax=190
+40	26	323	70	26	T	-	이벤트	outline=none,color=201904,amax=190
+41	126	323	112	26	T	-	갤러리	outline=none,color=201904,amax=190
+42	254	323	104	26	T	-	상장 목록	outline=none,color=201904,amax=190
+43	382	323	100	26	T	-	이름 변경	outline=none,color=201904,amax=190
+44	126	355	112	26	T	-	승부복	outline=none,color=201904,amax=190
+45	254	355	104	26	T	-	돌아가기	outline=none,color=201904,amax=190
+46	382	355	100	26	T	-	삭제	outline=none,color=201904,amax=190
+47	0	387	96	26	T	-	소유 경주마	outline=none,color=201904,amax=190
+48	126	387	112	26	T	-	자동 마구	outline=none,color=201904,amax=190
+49	254	387	104	26	T	-	등록	outline=none,color=201904,amax=190
+50	382	387	100	26	T	-	등록 추가	outline=none,color=201904,amax=190
+51	0	419	96	26	T	-	소유 망아지	outline=none,color=201904,amax=190
+52	126	419	112	26	T	-	로테이션	outline=none,color=201904,amax=190
+53	254	419	104	26	T	-	조교 설정	outline=none,color=201904,amax=190
+54	382	419	100	26	T	-	저장	outline=none,color=201904,amax=190
+55	0	451	96	26	T	-	소유 씨수말	outline=none,color=201904,amax=190
+56	126	451	112	26	T	-	종료	outline=none,color=201904,amax=190
+57	254	451	104	26	T	-	조교 평가	outline=none,color=201904,amax=190
+58	382	451	100	26	T	-	기수 변경	outline=none,color=201904,amax=190
+59	0	483	96	26	T	-	소유 번식 암말	outline=none,color=201904,amax=190
+60	126	483	112	26	T	-	교배	outline=none,color=201904,amax=190
+61	254	483	104	26	T	-	주전	outline=none,color=201904,amax=190
+62	382	483	100	26	T	-	경주 상세	outline=none,color=201904,amax=190

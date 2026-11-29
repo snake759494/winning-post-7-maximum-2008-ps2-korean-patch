@@ -1,0 +1,66 @@
+0	9	4	70	19	F	-	경주명	align=l
+1	167	4	40	19	F	-	개최	align=l
+2	289	4	70	19	F	-	경주명	align=l
+3	447	4	40	19	F	-	개최	align=l,margin=0
+4	8	29	155	18	F	-	사쓰키상	align=l
+5	167	29	60	18	F	-	나카야마	align=l
+6	8	48	155	18	F	-	일본 더비	align=l
+7	167	48	60	18	F	-	도쿄	align=l
+8	8	68	155	18	F	-	기쿠카상	align=l
+9	167	68	60	18	F	-	교토	align=l
+10	8	88	155	18	F	-	오카상	align=l
+11	167	88	60	18	F	-	한신	align=l
+12	8	109	155	18	F	-	오크스	align=l
+13	167	109	60	18	F	-	도쿄	align=l
+14	8	128	155	18	F	-	슈카상	align=l
+15	167	128	60	18	F	-	교토	align=l
+16	8	148	155	18	F	-	텐노상(봄)	align=l
+17	167	148	60	18	F	-	교토	align=l
+18	8	168	155	18	F	-	텐노상(가을)	align=l
+19	167	168	60	18	F	-	도쿄	align=l
+20	8	189	155	18	F	-	다카라즈카 기념	align=l
+21	167	189	60	18	F	-	한신	align=l
+22	8	208	155	18	F	-	아리마 기념	align=l
+23	167	208	60	18	F	-	나카야마	align=l
+24	8	229	155	18	F	-	페브러리 S	align=l
+25	167	229	60	18	F	-	도쿄	align=l
+26	8	248	155	18	F	-	다카마쓰노미야 기념	align=l
+27	167	248	60	18	F	-	주쿄	align=l
+28	8	269	155	18	F	-	NHK 마일C	align=l
+29	167	269	60	18	F	-	도쿄	align=l
+30	8	289	155	18	F	-	빅토리아 마일	align=l
+31	167	289	60	18	F	-	도쿄	align=l
+32	8	309	155	18	F	-	야스다 기념	align=l
+33	167	309	60	18	F	-	도쿄	align=l
+34	8	329	155	18	F	-	스프린터스 S	align=l
+35	167	329	60	18	F	-	나카야마	align=l
+36	288	29	155	18	F	-	엘리자베스 여왕배	align=l
+37	447	29	46	18	F	-	교토	align=l,margin=0
+38	288	48	155	18	F	-	마일 CS	align=l
+39	447	48	46	18	F	-	교토	align=l,margin=0
+40	288	68	155	18	F	-	재팬C 더트	align=l
+41	447	68	46	18	F	-	한신	align=l,margin=0
+42	288	88	155	18	F	-	재팬컵	align=l
+43	447	88	46	18	F	-	도쿄	align=l,margin=0
+44	288	109	155	18	F	-	한신 JF	align=l
+45	447	109	46	18	F	-	한신	align=l,margin=0
+46	288	128	155	18	F	-	아사히배 FS	align=l
+47	447	128	46	18	F	-	나카야마	align=l,margin=0
+48	288	148	155	18	F	-	켄터키 더비	align=l
+49	447	148	46	18	F	-	미국	align=l,margin=0
+50	288	168	155	18	F	-	프리크니스 S	align=l
+51	447	168	46	18	F	-	미국	align=l,margin=0
+52	288	189	155	18	F	-	벨몬트 S	align=l
+53	447	189	46	18	F	-	미국	align=l,margin=0
+54	288	208	155	18	F	-	영국 더비	align=l
+55	447	208	46	18	F	-	영국	align=l,margin=0
+56	447	229	46	18	F	-	영국	align=l,margin=0
+57	288	248	155	18	F	-	개선문상	align=l
+58	447	248	46	18	F	-	프랑스	align=l,margin=0
+59	288	269	155	18	F	-	두바이 월드C	align=l
+60	288	289	155	18	F	-	BC 클래식	align=l
+61	447	289	46	18	F	-	미국	align=l,margin=0
+62	288	309	155	18	F	-	BC 터프	align=l
+63	447	309	46	18	F	-	미국	align=l,margin=0
+64	288	329	155	18	F	-	알링턴 밀리언	align=l
+65	447	329	46	18	F	-	미국	align=l,margin=0

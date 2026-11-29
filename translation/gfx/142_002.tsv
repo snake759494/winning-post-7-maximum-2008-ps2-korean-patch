@@ -1,0 +1,7 @@
+0	39	9	215	27	F	-	거점과 조교사 전향 설정	color=D8E0B8,outline=304010
+1	3	54	77	26	F	-	거 점	bold,color=4A5A10,outline=D0D060
+2	3	86	77	27	F	-	조교사 전향	bold,color=4A5A10,outline=D0D060
+3	-5	131	50	27	T	-	관동	color=101010,outline=none
+4	67	131	50	27	T	-	관서	color=101010,outline=none
+5	-10	164	60	28	T	-	전향함	color=101010,outline=none
+6	55	164	75	28	T	-	전향 안 함	color=101010,outline=none

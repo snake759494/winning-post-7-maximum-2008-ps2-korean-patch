@@ -1,0 +1,9 @@
+0	224	142	78	27	F	-	구입 조건	
+1	528	2	80	28	F	-	구입 조건	color=3E5A12,outline=7A8C2A
+2	528	34	56	28	F	-	마명	color=3E5A12,outline=7A8C2A
+3	528	66	56	28	F	-	성별	color=3E5A12,outline=7A8C2A
+4	528	98	56	28	F	-	생년	color=3E5A12,outline=7A8C2A
+5	528	129	56	28	F	-	상태	color=3E5A12,outline=7A8C2A
+6	528	162	56	28	F	-	구입	color=3E5A12,outline=7A8C2A
+7	616	69	48	20	F	-	구입	size=17,margin=0,color=2E5A0E,outline=none
+8	625	36	27	24	F	-	완	

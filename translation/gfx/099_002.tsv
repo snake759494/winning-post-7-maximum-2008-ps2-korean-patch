@@ -1,0 +1,30 @@
+0	0	3	37	27	T	-	클래스	color=304701,outline=ADBB33
+1	66	3	150	27	T	-	현역 형제 평균 획득 상금	color=304701,outline=ADBB33
+2	0	34	45	27	T	-	경마장	color=304701,outline=ADBB33
+3	66	34	136	27	T	-	현역 형제 평균 승리수	color=304701,outline=ADBB33
+4	0	66	63	28	T	-	경주	color=304701,outline=ADBB33
+5	66	66	76	28	T	-	현역 형제	color=304701,outline=ADBB33
+6	157	66	30	22	T	-	1월	color=304701,outline=ADBB33
+7	201	66	31	22	T	-	7월	color=304701,outline=ADBB33
+8	157	90	30	22	T	-	2월	color=304701,outline=ADBB33
+9	201	90	31	22	T	-	8월	color=304701,outline=ADBB33
+10	157	114	30	22	T	-	3월	color=304701,outline=ADBB33
+11	201	114	31	22	T	-	9월	color=304701,outline=ADBB33
+12	157	138	30	22	T	-	4월	color=304701,outline=ADBB33
+13	188	138	44	22	T	-	10월	color=304701,outline=ADBB33
+14	157	162	30	22	T	-	5월	color=304701,outline=ADBB33
+15	188	162	44	22	T	-	11월	color=304701,outline=ADBB33
+16	157	186	30	22	T	-	6월	color=304701,outline=ADBB33
+17	188	186	44	22	T	-	12월	color=304701,outline=ADBB33
+18	0	97	37	27	T	-	기수	color=304701,outline=ADBB33
+19	66	97	25	27	T	-	월	color=304701,outline=ADBB33
+20	0	129	37	28	T	-	간격	color=304701,outline=ADBB33
+21	66	129	26	28	T	-	주	color=304701,outline=ADBB33
+22	106	129	32	28	T	-	부	color=304701,outline=ADBB33
+23	0	162	37	26	T	-	거리	color=304701,outline=ADBB33
+24	106	162	32	26	T	-	모	color=304701,outline=ADBB33
+25	0	194	63	28	T	-	타임	color=304701,outline=ADBB33
+26	66	194	76	28	T	-	주법	color=304701,outline=ADBB33
+27	0	226	183	28	T	-	로테이션 이름	color=304701,outline=ADBB33
+28	188	211	42	21	T	-	전주	color=304701,outline=ADBB33
+29	188	234	42	21	T	-	이번 주	color=304701,outline=ADBB33

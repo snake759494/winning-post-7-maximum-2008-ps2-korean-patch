@@ -1,0 +1,28 @@
+0	-6	9	96	20	F	-	관전 경주	margin=0,align=l
+1	290	9	38	20	F	-	조건	margin=0
+2	335	9	40	20	F	-	미승리	margin=0
+3	380	9	36	20	F	-	신마	margin=0
+4	-6	177	50	19	F	-	표시	margin=0,align=l
+5	14	197	118	19	F	-	월말 수지 보고	margin=0,align=l
+6	14	217	118	19	F	-	경주 결과 보고	margin=0,align=l
+7	14	237	118	19	F	-	튜토리얼	margin=0,align=l
+8	14	257	118	19	F	-	마명 표기	margin=0,align=l
+9	14	277	118	19	F	-	메시지	margin=0,align=l
+10	-6	305	80	19	F	-	사운드	margin=0,align=l
+11	13	345	100	19	F	-	효과음	margin=0,align=l
+12	13	365	105	19	F	-	사운드 출력	margin=0,align=l
+13	-4	393	92	25	T	-	설정 변경	margin=0
+14	-4	423	92	25	T	-	화면 조정	margin=0
+15	-4	453	92	25	T	-	초기값으로	margin=0
+16	-4	483	92	25	T	-	설정 완료	margin=0
+17	104	393	68	20	T	-	본다	margin=0
+18	176	393	68	20	T	-	안 본다	margin=0
+19	246	393	70	20	T	-	대기	margin=0
+20	104	413	68	20	T	-	가타카나	margin=0
+21	176	413	68	20	T	-	영문	margin=0
+22	304	413	20	20	T	-	대	margin=0
+23	324	413	21	20	T	-	소	margin=0
+24	104	433	68	20	T	-	보통	margin=0
+25	176	433	68	20	T	-	고속	margin=0
+26	104	453	68	20	T	-	스테레오	margin=0
+27	176	453	68	20	T	-	모노	margin=0

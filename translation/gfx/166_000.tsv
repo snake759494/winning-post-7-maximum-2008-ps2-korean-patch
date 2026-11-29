@@ -1,0 +1,8 @@
+0	-16	48	68	24	F	-	단승	color=D8D8D8,outline=303818
+1	57	48	70	24	F	-	틀복승	color=D8D8D8,outline=303818
+2	128	48	68	24	F	-	와이드	color=D8D8D8,outline=303818
+3	-16	72	68	24	F	-	연승	color=D8D8D8,outline=303818
+4	57	72	70	24	F	-	복승	color=D8D8D8,outline=303818
+5	128	72	68	24	F	-	삼쌍승	color=D8D8D8,outline=303818
+6	-16	96	68	24	F	-	삼복승	color=D8D8D8,outline=303818
+7	57	96	68	24	F	-	쌍승	color=D8D8D8,outline=303818,margin=0

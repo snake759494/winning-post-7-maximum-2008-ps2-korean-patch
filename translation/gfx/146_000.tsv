@@ -1,0 +1,25 @@
+0	-14	1	41	27	T	-	평가	color=304702,outline=ADBB34
+1	217	0	64	30	T	-	위험도	color=304702,outline=ADBB34
+2	-14	32	186	22	F	-	성립하는 배합 이론/폭발력	align=l,size=16
+3	-14	167	96	24	F	-	목장장 진단	align=l,size=18
+4	118	241	38	17	F	-	스피드	size=13
+5	174	241	38	17	F	-	스태미나	size=13
+6	231	241	38	17	F	-	파워	size=13
+7	288	240	36	18	F	-	순발	size=14
+8	345	240	35	18	F	-	유연	size=14
+9	126	260	67	17	F	-	스피드 계통	size=13
+10	223	260	71	17	F	-	스태미나 계통	size=13
+11	326	260	65	17	F	-	유행 혈통	size=14
+12	102	285	32	20	F	-	근성	size=14,margin=1
+13	154	285	37	20	F	-	조숙	size=14,margin=1
+14	210	285	35	20	F	-	만성	size=14,margin=1
+15	265	285	37	20	F	-	기질	size=14,margin=1
+16	335	285	53	20	F	-	대씨수말	size=14,margin=1
+17	126	305	66	17	F	-	영세 혈통	size=14,margin=1
+18	335	305	53	17	F	-	명씨수말	size=14,margin=1
+19	401	238	63	23	T	-	본 주	color=304702,outline=ADBB34
+20	401	265	63	23	T	-	여세주	color=304702,outline=ADBB34
+21	401	293	63	23	T	-	거리 적성	size=17,color=304702,outline=ADBB34
+22	401	321	63	23	T	-	마장 적성	size=17,color=304702,outline=ADBB34
+23	401	349	63	23	T	-	성장형	color=304702,outline=ADBB34
+24	401	377	63	23	T	-	기 질	color=304702,outline=ADBB34

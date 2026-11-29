@@ -1,0 +1,22 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.iso
+*.xdelta
+*.p2s
+work/
+cafe/
+
+# 원문이 들어 있는 작업 목록 (배포하지 않음)
+translation/jobs/
+translation/glossary.tsv
+
+# 글꼴·외부 실행 파일·이미지
+*.ttf
+*.otf
+*.exe
+*.dll
+*.png
+*.zip
+
+# 파이썬
+__pycache__/
+*.pyc

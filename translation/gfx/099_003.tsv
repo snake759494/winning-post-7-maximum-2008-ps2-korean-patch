@@ -1,0 +1,118 @@
+0	0	2	56	20	F	-	큰 무대	color=E0E0E0,outline=303030,margin=0
+1	72	2	64	20	F	-	큰 무대	color=3C5A21,outline=none,margin=0
+2	0	26	56	20	F	-	GⅡ 강자	color=E0E0E0,outline=303030,margin=0
+3	72	26	64	20	F	-	GⅡ 강자	color=3C5A21,outline=none,margin=0
+4	0	50	56	20	F	-	교류 중상	color=E0E0E0,outline=303030,margin=0
+5	72	50	64	20	F	-	교류 중상	color=3C5A21,outline=none,margin=0
+6	0	74	56	20	F	-	로컬	color=E0E0E0,outline=303030,margin=0
+7	72	74	64	20	F	-	로컬	color=3C5A21,outline=none,margin=0
+8	0	98	56	20	F	-	건곤일척	color=E0E0E0,outline=303030,margin=0
+9	72	98	64	20	F	-	건곤일척	color=3C5A21,outline=none,margin=0
+10	0	122	56	20	F	-	대약진	color=E0E0E0,outline=303030,margin=0
+11	72	122	64	20	F	-	대약진	color=3C5A21,outline=none,margin=0
+12	0	146	56	20	F	-	철포	color=E0E0E0,outline=303030,margin=0
+13	72	146	64	20	F	-	철포	color=3C5A21,outline=none,margin=0
+14	0	170	56	20	F	-	실전 향상	color=E0E0E0,outline=303030,margin=0
+15	72	170	64	20	F	-	실전 향상	color=3C5A21,outline=none,margin=0
+16	0	194	56	20	F	-	2세전	color=E0E0E0,outline=303030,margin=0
+17	72	194	64	20	F	-	2세전	color=3C5A21,outline=none,margin=0
+18	0	218	56	20	F	-	3세전	color=E0E0E0,outline=303030,margin=0
+19	72	218	64	20	F	-	3세전	color=3C5A21,outline=none,margin=0
+20	0	242	56	20	F	-	고마전	color=E0E0E0,outline=303030,margin=0
+21	72	242	64	20	F	-	고마전	color=3C5A21,outline=none,margin=0
+22	0	266	56	20	F	-	단거리	color=E0E0E0,outline=303030,margin=0
+23	72	266	64	20	F	-	단거리	color=3C5A21,outline=none,margin=0
+24	0	290	56	20	F	-	장거리	color=E0E0E0,outline=303030,margin=0
+25	72	290	64	20	F	-	장거리	color=3C5A21,outline=none,margin=0
+26	0	314	56	20	F	-	원정 경주	color=E0E0E0,outline=303030,margin=0
+27	72	314	64	20	F	-	원정 경주	color=3C5A21,outline=none,margin=0
+28	0	338	56	20	F	-	해외 원정	color=E0E0E0,outline=303030,margin=0
+29	72	338	64	20	F	-	해외 원정	color=3C5A21,outline=none,margin=0
+30	0	362	56	20	F	-	스피드	color=E0E0E0,outline=303030,margin=0
+31	72	362	64	20	F	-	스피드	color=3C5A21,outline=none,margin=0
+32	0	386	56	20	F	-	유연성	color=E0E0E0,outline=303030,margin=0
+33	72	386	64	20	F	-	유연성	color=3C5A21,outline=none,margin=0
+34	0	410	56	20	F	-	승부 근성	color=E0E0E0,outline=303030,margin=0
+35	72	410	64	20	F	-	승부 근성	color=3C5A21,outline=none,margin=0
+36	0	434	56	20	F	-	영리함	color=E0E0E0,outline=303030,margin=0
+37	72	434	64	20	F	-	영리함	color=3C5A21,outline=none,margin=0
+38	152	2	64	20	F	-	스타트	color=E0E0E0,outline=303030,margin=0
+39	232	2	64	20	F	-	스타트	color=3C5A21,outline=none,margin=0
+40	152	26	64	20	F	-	초장거리	color=E0E0E0,outline=303030,margin=0
+41	232	26	64	20	F	-	초장거리	color=3C5A21,outline=none,margin=0
+42	152	50	64	20	F	-	터프니스	color=E0E0E0,outline=303030,margin=0
+43	232	50	64	20	F	-	터프니스	color=3C5A21,outline=none,margin=0
+44	152	74	64	20	F	-	신마 교육	color=E0E0E0,outline=303030,margin=0
+45	232	74	64	20	F	-	신마 교육	color=3C5A21,outline=none,margin=0
+46	152	98	64	20	F	-	대경주	color=E0E0E0,outline=303030,margin=0
+47	232	98	64	20	F	-	대경주	color=3C5A21,outline=none,margin=0
+48	152	122	64	20	F	-	중마장	color=E0E0E0,outline=303030,margin=0
+49	232	122	64	20	F	-	중마장	color=3C5A21,outline=none,margin=0
+50	152	146	64	20	F	-	암말	color=E0E0E0,outline=303030,margin=0
+51	232	146	64	20	F	-	암말	color=3C5A21,outline=none,margin=0
+52	152	170	64	20	F	-	순응	color=E0E0E0,outline=303030,margin=0
+53	232	170	64	20	F	-	순응	color=3C5A21,outline=none,margin=0
+54	152	194	64	20	F	-	잔디	color=E0E0E0,outline=303030,margin=0
+55	232	194	64	20	F	-	잔디	color=3C5A21,outline=none,margin=0
+56	152	218	64	20	F	-	더트	color=E0E0E0,outline=303030,margin=0
+57	232	218	64	20	F	-	더트	color=3C5A21,outline=none,margin=0
+58	152	242	64	20	F	-	기질난	color=E0E0E0,outline=303030,margin=0
+59	232	242	64	20	F	-	기질난	color=3C5A21,outline=none,margin=0
+60	152	266	64	20	F	-	휴식 후	color=E0E0E0,outline=303030,margin=0
+61	232	266	64	20	F	-	휴식 후	color=3C5A21,outline=none,margin=0
+62	152	290	64	20	F	-	실전 급변	color=E0E0E0,outline=303030,margin=0
+63	232	290	64	20	F	-	실전 급변	color=3C5A21,outline=none,margin=0
+64	152	314	64	20	F	-	스파르타	color=E0E0E0,outline=303030,margin=0
+65	232	314	64	20	F	-	스파르타	color=3C5A21,outline=none,margin=0
+66	152	338	64	20	F	-	순발력	color=E0E0E0,outline=303030,margin=0
+67	232	338	64	20	F	-	순발력	color=3C5A21,outline=none,margin=0
+68	152	362	64	20	F	-	정신력	color=E0E0E0,outline=303030,margin=0
+69	232	362	64	20	F	-	정신력	color=3C5A21,outline=none,margin=0
+70	152	386	64	20	F	-	파워	color=E0E0E0,outline=303030,margin=0
+71	232	386	64	20	F	-	파워	color=3C5A21,outline=none,margin=0
+72	152	410	64	20	F	-	건강	color=E0E0E0,outline=303030,margin=0
+73	232	410	64	20	F	-	건강	color=3C5A21,outline=none,margin=0
+74	312	2	64	20	F	-	수말 압도	color=E0E0E0,outline=303030,margin=0
+75	392	2	64	20	F	-	수말 압도	color=3C5A21,outline=none,margin=0
+76	312	26	64	20	F	-	여름 말	color=E0E0E0,outline=303030,margin=0
+77	392	26	64	20	F	-	여름 말	color=3C5A21,outline=none,margin=0
+78	312	50	64	20	F	-	가벼운 핸디	color=E0E0E0,outline=303030,margin=0
+79	392	50	64	20	F	-	가벼운 핸디	color=3C5A21,outline=none,margin=0
+80	312	74	64	20	F	-	격상 도전	color=E0E0E0,outline=303030,margin=0
+81	392	74	64	20	F	-	격상 도전	color=3C5A21,outline=none,margin=0
+82	312	98	64	20	F	-	긴고삐	color=E0E0E0,outline=303030,margin=0
+83	392	98	64	20	F	-	긴고삐	color=3C5A21,outline=none,margin=0
+84	312	122	64	20	F	-	교체	color=E0E0E0,outline=303030,margin=0
+85	392	122	64	20	F	-	교체	color=3C5A21,outline=none,margin=0
+86	312	146	64	20	F	-	해외 경험	color=E0E0E0,outline=303030,margin=0
+87	392	146	64	20	F	-	해외 경험	color=3C5A21,outline=none,margin=0
+88	312	170	64	20	F	-	복병	color=E0E0E0,outline=303030,margin=0
+89	392	170	64	20	F	-	복병	color=3C5A21,outline=none,margin=0
+90	312	194	64	20	F	-	풍차채찍	color=E0E0E0,outline=303030,margin=0
+91	392	194	64	20	F	-	풍차채찍	color=3C5A21,outline=none,margin=0
+92	312	218	64	20	F	-	완력	color=E0E0E0,outline=303030,margin=0
+93	392	218	64	20	F	-	완력	color=3C5A21,outline=none,margin=0
+94	312	242	64	20	F	-	페이스	color=E0E0E0,outline=303030,margin=0
+95	392	242	64	20	F	-	페이스	color=3C5A21,outline=none,margin=0
+96	312	266	64	20	F	-	가벼운 조교	color=E0E0E0,outline=303030,margin=0
+97	392	266	64	20	F	-	가벼운 조교	color=3C5A21,outline=none,margin=0
+98	308	289	46	17	F	-	비서	color=4A5A10,outline=none,margin=0
+99	360	289	46	17	F	-	목장장	color=4A5A10,outline=none,margin=0
+100	412	289	46	17	F	-	갓파기	color=4A5A10,outline=none,margin=0
+101	464	289	32	17	F	-	나가	color=4A5A10,outline=none,margin=0
+102	304	331	11	16	F	-	미	color=4A5A10,outline=none,margin=0
+103	325	330	42	18	F	-	미카	color=4A5A10,outline=none,margin=0
+104	382	334	48	15	F	-	자동마구	margin=1
+105	382	362	48	15	F	-	자동마구	margin=1
+106	382	390	48	15	F	-	관전	margin=1
+107	382	418	48	15	F	-	관전	margin=1
+108	382	446	48	15	F	-	오리지널	margin=1
+109	440	333	42	16	T	-	1년 전	color=304701,outline=ADBB33
+110	440	356	42	16	T	-	2년 전	color=304701,outline=ADBB33
+111	440	380	42	16	T	-	3년 전	color=304701,outline=ADBB33
+112	440	404	42	16	T	-	4년 전	color=304701,outline=ADBB33
+113	440	428	42	16	T	-	5년 전	color=304701,outline=ADBB33
+114	306	369	50	26	F	-	컨디션	
+115	306	401	50	26	F	-	피로	
+116	306	434	50	26	F	-	체중	
+117	0	455	96	18	T	-	리딩 성적	color=304701,outline=ADBB33

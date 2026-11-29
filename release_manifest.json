@@ -1,0 +1,23 @@
+{
+ "version": "v1.8",
+ "date": "2026-11-29",
+ "game": "Winning Post 7 Maximum 2008 (Japan) / SLPM-66950 / PS2",
+ "xdelta_options": "xdelta3 -e -0 -S none -A (no compression, no secondary compression, no application header)",
+ "files": [
+  {
+   "target": "Winning Post 7 Maximum 2008 (Japan).iso",
+   "asset": "Winning_Post_7_Maximum_2008_KO_v1.8.xdelta",
+   "asset_size": 2440166,
+   "asset_md5": "2053c99e61557f3210294d16c09f66ef",
+   "asset_sha256": "decaa9146dbb787578e23613ba9b6bfc647bc90ec7089d7b17ffb9e5f6b2a253",
+   "source_size": 1412104192,
+   "source_md5": "8878647ef673133c450c2f8eb1757b57",
+   "source_sha1": "506bdc2235273b8659142b09c67694b0fadf9601",
+   "source_sha256": "238bace05230602aaaa332c8f0bbe2c98f1dcf936a012e1dd294f37a18ff5d51",
+   "output_size": 1412104192,
+   "output_md5": "9736f58fee1de591be77bc52b18a223a",
+   "output_sha1": "9d8fe4fe6f472700a5363ee1098d6abdb459760e",
+   "output_sha256": "306c23f0c4574efde55af9f238285c9c112c77db2bceb12ade3c26a0262e9dd8"
+  }
+ ]
+}

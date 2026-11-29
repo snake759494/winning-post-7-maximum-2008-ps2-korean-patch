@@ -1,0 +1,32 @@
+0	-15	0	70	20	T	-	기본 시설	margin=0,align=l
+1	104	0	40	20	T	-	목초	margin=0,align=l
+2	229	0	73	20	T	-	언덕 주로	margin=0,align=l
+3	349	0	122	20	T	-	트랙 코스	margin=0,align=l
+4	-15	20	106	20	T	-	망아지 육성 시설	margin=0,align=l
+5	104	20	122	20	T	-	씨수말 사육 시설	margin=0,align=l
+6	227	20	122	20	T	-	휴양마 사육 시설	margin=0,align=l
+7	350	20	72	20	T	-	관광 시설	margin=0,align=l
+8	-15	40	70	20	T	-	수의 시설	margin=0,align=l
+9	104	40	76	20	T	-	온천 시설	margin=0,align=l
+10	-14	61	102	31	T	-	기본 시설	margin=0,align=l
+11	180	61	81	31	T	-	목 초	margin=0
+12	-15	95	104	32	T	-	언덕 주로	margin=0,align=l
+13	186	96	169	30	T	-	트랙 코스	margin=0,align=l
+14	-14	129	151	32	T	-	망아지 육성 시설	margin=0,align=l
+15	181	129	176	32	T	-	씨수말 사육 시설	margin=0,align=l
+16	-14	163	175	32	T	-	휴양마 사육 시설	margin=0,align=l
+17	181	163	104	32	T	-	관광 시설	margin=0,align=l
+18	-15	196	104	33	T	-	수의 시설	margin=0,align=l
+19	181	197	104	32	T	-	온천 시설	margin=0,align=l
+20	-12	231	44	21	T	-	일본	margin=0
+21	37	231	50	21	T	-	미국	margin=0
+22	89	231	50	21	T	-	유럽	margin=0
+23	140	231	50	21	T	-	클럽	margin=0
+24	198	235	16	15	T	-	완	margin=0,color=862614,outline=none
+25	383	65	78	24	F	-	공사 중	margin=0,color=6A1410
+26	383	99	78	24	F	-	교체 중	margin=0,color=6A1410
+27	6	301	86	25	F	-	확장 단계	margin=0,align=l
+28	6	330	86	25	F	-	공사 비용	margin=0,align=l
+29	6	358	86	25	F	-	공사 기간	margin=0,align=l
+30	6	385	86	25	F	-	월 유지비	margin=0,align=l
+31	6	413	86	25	F	-	설 명	margin=0,align=l

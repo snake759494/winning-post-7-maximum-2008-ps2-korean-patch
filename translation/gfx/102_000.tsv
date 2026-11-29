@@ -1,0 +1,19 @@
+0	52	2	18	19	T	-	외
+1	8	61	18	21	T	-	외
+2	8	121	18	22	T	-	외
+3	118	2	46	19	T	-	일본	size=14,outline=none
+4	118	24	46	19	T	-	도쿄	size=14,outline=none
+5	118	46	46	19	T	-	나카야마	size=14,outline=none
+6	118	68	46	19	T	-	교토	size=14,outline=none
+7	118	90	46	19	T	-	한신	size=14,outline=none
+8	118	112	46	19	T	-	삿포로	size=14,outline=none
+9	118	134	46	19	T	-	하코다테	size=14,outline=none
+10	118	156	46	19	T	-	니가타	size=14,outline=none
+11	118	178	46	19	T	-	후쿠시마	size=14,outline=none
+12	118	200	46	19	T	-	주쿄	size=14,outline=none
+13	118	222	46	19	T	-	고쿠라	size=14,outline=none
+14	163	0	60	23	T	-	거리	size=18
+15	163	24	76	23	T	-	타임	size=18
+16	163	47	60	24	T	-	마명	size=18
+17	170	86	16	44	F	-	잔\n디	size=14,margin=0
+18	195	78	15	62	F	-	더\n트	size=15,margin=0

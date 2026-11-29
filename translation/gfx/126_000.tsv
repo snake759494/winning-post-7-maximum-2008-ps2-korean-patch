@@ -1,0 +1,14 @@
+0	-12	2	80	31	F	-	자동 마구	margin=0
+1	75	4	52	27	F	-	귀덮개	margin=0
+2	163	4	124	27	F	-	블링커 귀덮개	margin=0
+3	322	4	118	27	F	-	섀도롤	margin=0
+4	460	4	36	27	F	-	붕	margin=0,align=r
+5	-16	46	62	27	F	-	대	margin=0,align=l
+6	-2	81	121	25	T	-	마구 장착 설정	align=l
+7	24	111	70	22	T	-	귀덮개	
+8	-7	138	131	23	T	-	블링커 귀덮개	align=l
+9	-8	166	135	22	T	-	섀도롤	align=l
+10	-2	193	121	23	T	-	붕대	align=l
+11	0	221	115	25	T	-	설정 완료	align=l
+12	138	47	35	29	F	-	없음	margin=0,size=16
+13	345	92	22	19	F	-	없음	margin=0,fill=D8D8D8,color=4A4436,size=10

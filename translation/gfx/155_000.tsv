@@ -1,0 +1,38 @@
+0	-3	40	70	22	F	-	정지 설정	
+1	77	40	38	22	F	-	일정	
+2	158	40	70	22	F	-	이벤트	align=l
+3	-3	244	70	22	F	-	표시 설정	
+4	77	244	56	22	F	-	소속국	
+5	78	71	71	20	F	-	5월 1주	
+6	159	71	224	20	F	-	노미네이션 세일·교배	align=l
+7	78	95	71	20	F	-	5월 5주	
+8	159	95	224	20	F	-	일본 더비	align=l
+9	78	119	71	20	F	-	6월 1주	
+10	159	119	224	20	F	-	교배	align=l
+11	78	143	71	20	F	-	8월 1주	
+12	159	143	224	20	F	-	망아지 세일	align=l
+13	78	167	71	20	F	-	10월 1주	
+14	159	167	224	20	F	-	번식 암말 세일	align=l
+15	78	191	71	20	F	-	12월 3주	
+16	159	191	224	20	F	-	해외 트레이닝 세일	align=l
+17	78	215	71	20	F	-	12월 4주	
+18	159	215	224	20	F	-	연말	align=l
+19	402	0	88	24	T	-	5월 1주	align=l,color=181410,outline=none
+20	402	24	88	24	T	-	5월 5주	align=l,color=181410,outline=none
+21	402	48	88	24	T	-	6월 1주	align=l,color=181410,outline=none
+22	402	72	88	24	T	-	8월 1주	align=l,color=181410,outline=none
+23	402	96	88	24	T	-	10월 1주	align=l,color=181410,outline=none
+24	402	120	88	24	T	-	12월 3주	align=l,color=181410,outline=none
+25	402	144	88	24	T	-	12월 4주	align=l,color=181410,outline=none
+26	102	355	292	25	T	-	노미네이션 세일·교배	align=l,color=181410,outline=none
+27	394	355	60	25	T	-	연말	align=l,color=181410,outline=none
+28	102	379	320	25	T	-	일본 더비	align=l,color=181410,outline=none
+29	102	403	320	25	T	-	교배	align=l,color=181410,outline=none
+30	102	427	320	25	T	-	망아지 세일	align=l,color=181410,outline=none
+31	102	451	320	25	T	-	번식 암말 세일	align=l,color=181410,outline=none
+32	102	475	320	25	T	-	해외 트레이닝 세일	align=l,color=181410,outline=none
+33	-2	354	88	26	T	-	주 수 설정	color=181410,outline=none
+34	-2	383	88	26	T	-	정지 설정	color=181410,outline=none
+35	-2	411	88	26	T	-	표시 설정	color=181410,outline=none
+36	8	443	24	26	T	-	시	color=181410,outline=none
+37	48	443	26	26	T	-	작	color=181410,outline=none
