@@ -47,7 +47,7 @@ python tools/build.py                   # → Winning Post 7 Maximum 2008 (Korea
 ## 배포 파일
 
 ```powershell
-xdelta3 -e -0 -S none -A -s "Winning Post 7 Maximum 2008 (Japan).iso" "Winning Post 7 Maximum 2008 (Korean).iso" Winning_Post_7_Maximum_2008_KO_v1.8.xdelta
+xdelta3 -e -0 -S none -A -s "Winning Post 7 Maximum 2008 (Japan).iso" "Winning Post 7 Maximum 2008 (Korean).iso" Winning_Post_7_Maximum_2008_KO_v1.9.xdelta
 ```
 
 ## 번역 수정

@@ -1,10 +1,10 @@
 # 위닝 포스트 7 맥시멈 2008 (Winning Post 7 MAXIMUM 2008) PS2 한글패치
 
-PS2 일본판 **ウイニングポスト7 MAXIMUM2008 (SLPM-66950)** 용 비공식 한국어 패치입니다. 비서·라이벌·조교사·기수 대사와 경주 이벤트, 메뉴·시스템 문자열, 실황 중계, 경주명·경마장 이름, 말 이름·인명 데이터, 화면 속 그림 글자까지 한국어로 바꿨습니다. 마주 이름 입력 키보드에서 한글도 입력할 수 있습니다. 현재 배포판은 **v1.8 (2026-11-29)** 입니다.
+PS2 일본판 **ウイニングポスト7 MAXIMUM2008 (SLPM-66950)** 용 비공식 한국어 패치입니다. 비서·라이벌·조교사·기수 대사와 경주 이벤트, 메뉴·시스템 문자열, 실황 중계, 경주명·경마장 이름, 말 이름·인명 데이터, 화면 속 그림 글자까지 한국어로 바꿨습니다. 마주 이름 입력 키보드에서 한글도 입력할 수 있습니다. 현재 배포판은 **v1.9 (2026-11-29)** 입니다.
 
 [패치 다운로드](https://github.com/snake759494/winning-post-7-maximum-2008-ps2-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
-릴리즈 첨부 파일은 **Winning_Post_7_Maximum_2008_KO_v1.8.xdelta** 하나입니다. 저장소에는 제작 도구·번역 결과만 공개합니다. 원본 및 완성 디스크 이미지, 게임에서 추출한 파일, 일본어 원문 대사, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다.
+릴리즈 첨부 파일은 **Winning_Post_7_Maximum_2008_KO_v1.9.xdelta** 하나입니다. 저장소에는 제작 도구·번역 결과만 공개합니다. 원본 및 완성 디스크 이미지, 게임에서 추출한 파일, 일본어 원문 대사, 글꼴 파일, 외부 실행 파일은 포함하지 않습니다.
 
 ## 대상 버전
 
@@ -18,11 +18,11 @@ PS2 일본판 **ウイニングポスト7 MAXIMUM2008 (SLPM-66950)** 용 비공�
 | **원본 ISO MD5** | `8878647ef673133c450c2f8eb1757b57` |
 | 원본 ISO SHA-1 | `506bdc2235273b8659142b09c67694b0fadf9601` |
 | 원본 ISO SHA-256 | `238bace05230602aaaa332c8f0bbe2c98f1dcf936a012e1dd294f37a18ff5d51` |
-| xdelta 파일 크기 | 2,440,166 바이트 |
-| xdelta SHA-256 | `decaa9146dbb787578e23613ba9b6bfc647bc90ec7089d7b17ffb9e5f6b2a253` |
+| xdelta 파일 크기 | 5,604,428 바이트 |
+| xdelta SHA-256 | `2f921aaf469f6f59437fc3d109bc6c0f98e8b6832f3dcd0efbe678ecf854de7b` |
 | 적용 결과 ISO 크기 | 1,412,104,192 바이트 (원본과 같음) |
-| 적용 결과 ISO SHA-1 | `9d8fe4fe6f472700a5363ee1098d6abdb459760e` |
-| 적용 결과 ISO SHA-256 | `306c23f0c4574efde55af9f238285c9c112c77db2bceb12ade3c26a0262e9dd8` |
+| 적용 결과 ISO SHA-1 | `04eed1e8d2e20f21ad11f50e9617d8d2611dbb68` |
+| 적용 결과 ISO SHA-256 | `7b85e9211106f666053d3131b3a1f07d62d732256a1084d496b47e27529ecc89` |
 
 ## 패치 적용 방법
 
@@ -36,7 +36,7 @@ Get-FileHash -Algorithm MD5 -LiteralPath ".\Winning Post 7 Maximum 2008 (Japan).
 
 ### xdelta UI 사용
 
-1. 릴리즈에서 `Winning_Post_7_Maximum_2008_KO_v1.8.xdelta` 를 받습니다.
+1. 릴리즈에서 `Winning_Post_7_Maximum_2008_KO_v1.9.xdelta` 를 받습니다.
 2. xdelta3 패치 도구의 **Apply Patch** 를 엽니다.
 3. **Patch** 에 xdelta 파일, **Source File** 에 해시가 일치하는 원본 ISO 를 선택합니다.
 4. **Output File** 에 새 파일명(예: `Winning Post 7 Maximum 2008 (Korean).iso`)을 지정합니다.
@@ -46,13 +46,13 @@ xdelta 는 호환성을 위해 압축 없이(`-0`), 2차 압축과 파일 경로
 ### 명령줄 사용
 
 ```powershell
-.\xdelta3.exe -d -s ".\Winning Post 7 Maximum 2008 (Japan).iso" .\Winning_Post_7_Maximum_2008_KO_v1.8.xdelta ".\Winning Post 7 Maximum 2008 (Korean).iso"
+.\xdelta3.exe -d -s ".\Winning Post 7 Maximum 2008 (Japan).iso" .\Winning_Post_7_Maximum_2008_KO_v1.9.xdelta ".\Winning Post 7 Maximum 2008 (Korean).iso"
 ```
 
 해시를 자동 검사하는 도구도 있습니다(Python 3 + xdelta3 필요, 기존 출력 파일은 덮어쓰지 않음).
 
 ```powershell
-python tools/apply_release.py --xdelta .\xdelta3.exe --source ".\Winning Post 7 Maximum 2008 (Japan).iso" --patch .\Winning_Post_7_Maximum_2008_KO_v1.8.xdelta --output ".\Winning Post 7 Maximum 2008 (Korean).iso"
+python tools/apply_release.py --xdelta .\xdelta3.exe --source ".\Winning Post 7 Maximum 2008 (Japan).iso" --patch .\Winning_Post_7_Maximum_2008_KO_v1.9.xdelta --output ".\Winning Post 7 Maximum 2008 (Korean).iso"
 ```
 
 ### PCSX2 에서 실행
